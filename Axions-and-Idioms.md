@@ -1,1 +1,1 @@
-How to do the most common of task.
+A set of adaptable recipes for the most common code outcomes.
