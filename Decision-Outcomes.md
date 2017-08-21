@@ -1,0 +1,1 @@
+The Criticide critical decision-making approach builds upon many existing bodies of knowledge. Strictly not required to understand the "Criticide Approach" some appreciation of the prior art in this area can be very informative.  
