@@ -7,4 +7,4 @@
 - [Style & Standard](https://github.com/rayk/open-criticide/wiki/Code-Style)
 - [Axiom & Idioms](https://github.com/rayk/open-criticide/wiki/Axioms-and-Idioms)
 - [Structure](https://github.com/rayk/open-criticide/wiki/Architectural-Structure)
-- [Form](https://github.com/rayk/open-criticide/wiki/Code-Form)
+- [Code Form](https://github.com/rayk/open-criticide/wiki/Code-Form)
