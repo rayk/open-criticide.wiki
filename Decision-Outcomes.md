@@ -3,7 +3,7 @@ The Criticide critical decision-making approach builds upon many existing bodies
 #### _**Influences**_
 _The material influence on the Criticide Approach, not in any particular order._
 
-[Constraint Theory](https://en.wikipedia.org/wiki/Theory_of_constraints) _AKA: T.O.C_, not without it critics, does offer a practical and clear Thinking Process around lifting the _fog of war_ surround many problems and decisions.
+[Constraint Theory](https://en.wikipedia.org/wiki/Theory_of_constraints) _AKA: T.O.C_, not without it critics, does offer a practical and clear Thinking Process around lifting the _fog of war_ surround many problems and decisions. By blending T.O.C with [Queueing Theory](https://en.wikipedia.org/wiki/Queueing_theory) and economic [Mathematical Optimization](https://en.wikipedia.org/wiki/Mathematical_optimization) we gain a context to frame decisions. 
 
 [Probabilistic Graphical Model](https://en.wikipedia.org/wiki/Graphical_model) (PGM), affords a mathematic approaching to capturing the probabilistic nature of all real-life situations from the simple almost deterministic to the multilayer conditionally dependent situations. 
 
