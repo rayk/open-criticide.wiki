@@ -2,7 +2,7 @@ A set of adaptable JavaScript recipes for the most common code outcomes.
 
 ### Axioms
 Each code recipe is motivative by the one or more of the following self-evident truths: 
-1. **Robustness** - The less number of ways a piece of code could break, the less number of automated verification test is required.
+1. **Robustness** - The less number of ways a piece of code could break, the less number of automated verification test are required.
 2. **Test** - Integration Test that validates correct behaviour, provide greater value than those written verify correct implementation.
 3. **Declarative** Declaring the desired behaviour of code is a better description of intent than describing the how the code should achieve a particular outcome.    
 4. **Algebraic** - Code that can be described by _"For a given value this code always returns a given result."_ is easiest to understand, it also happens to be the most robust.
