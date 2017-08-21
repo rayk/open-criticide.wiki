@@ -1,6 +1,6 @@
 A set of adaptable JavaScript recipes for the most common code outcomes.
 
-### Common Axioms
+### Axioms
 Each code recipe is motivative by the one or more of the following self-evident truths: 
 1. The less number of ways a piece of code could break, the less number of automated verification test are required.
 2. Integration Test that validates correct behaviour, have greater value than those written verify correct implementation.
