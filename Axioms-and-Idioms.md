@@ -1,4 +1,4 @@
-A set of adaptable recipes for the most common code outcomes.
+A set of adaptable JavaScript recipes for the most common code outcomes.
 
 ### Common Axions
 Each code recipe is motivative by the one or more of the following: 
