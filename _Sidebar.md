@@ -4,7 +4,7 @@
 [Guides]()
 
 [Perspectives](https://github.com/rayk/open-criticide/wiki/Realisation-Perspective)
-- Style & Standard
+- [Style & Standard](https://github.com/rayk/open-criticide/wiki/Code-Style)
 - [Axiom & Idioms](https://github.com/rayk/open-criticide/wiki/Axioms-and-Idioms)
 - Structure
 - Form
