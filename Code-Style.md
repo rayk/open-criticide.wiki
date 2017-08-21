@@ -1,0 +1,3 @@
+Simplest and most automated part of Criticide development. JavaScript is particularly well-known for it laid back strictness when its syntax. To reduce some cognitive burden that comes with this laziness, we have adopted the opinionated and well debated [Prettier Approach](https://github.com/prettier/prettier) as the foundation.
+
+The additions and extensions to this foundation are described below when required. Step to make complying to the standard can be found in the contribution guide.
