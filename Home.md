@@ -8,5 +8,5 @@ Decision Outcomes elaborates upon the domain area of the application by explaini
 
 Field Guides describe in an application agnostic manner the functions of criticide decision tool.
 
-Realisation Perspective provides the foundation of implementation approach that has taken in criticide, covering everything from code style to the architectural structure.
+[Realisation Perspective](https://github.com/rayk/open-criticide/wiki/Realisation-Perspective) provides the foundation of implementation approach that has taken in criticide, covering everything from code style to the architectural structure.
 
