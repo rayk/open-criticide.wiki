@@ -5,6 +5,6 @@
 
 [Perspectives](https://github.com/rayk/open-criticide/wiki/Realisation-Perspective)
 - Style & Standard
-- [Axion & Idioms](https://github.com/rayk/open-criticide/wiki/Axions-and-Idioms)
+- [Axiom & Idioms](https://github.com/rayk/open-criticide/wiki/Axioms-and-Idioms)
 - Structure
 - Form
