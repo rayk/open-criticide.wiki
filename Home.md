@@ -4,7 +4,7 @@ Housed here is static meta knowledge about Open-Criticide, whereas the documenta
 
 The following categories provide a structure to the knowledge contained here. 
 
-Decision Outcomes elaborates upon the domain area of the application by explaining probabilistic models, constraint theory and knowledge flows.
+[Decision Outcomes](https://github.com/rayk/open-criticide/wiki/Decision-Outcomes) elaborates upon the domain area of the application by explaining probabilistic models, constraint theory and knowledge flows.
 
 Field Guides describe in an application agnostic manner the functions of criticide decision tool.
 
