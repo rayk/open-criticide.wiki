@@ -1,6 +1,6 @@
-Outcomes
-Guides
-Perspectives
+[Outcomes]()
+[Guides]()
+[Perspectives](https://github.com/rayk/open-criticide/wiki/Realisation-Perspective)
 - Style & Standard
 - Axion & Idioms
 - Structure
