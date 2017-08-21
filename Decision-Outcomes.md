@@ -1,6 +1,6 @@
 The Criticide critical decision-making approach builds upon many existing bodies of knowledge. Strictly not required to understand the _"Criticide Approach"_ some appreciation of the prior art in this area can be very informative.  
 
-_**Influences Not in any particular order:**_
+#### _**Influences Not in any particular order:**_
 
 [Constraint Theory](https://en.wikipedia.org/wiki/Theory_of_constraints) _AKA: T.O.C_, not without it critics, does offer a practical and clear Thinking Process around lifting the _fog of war_ surround many problems and decisions.
 
