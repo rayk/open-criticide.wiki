@@ -11,5 +11,5 @@ Each code recipe is motivative by the one or more of the following self-evident 
 7. **Identity** - Logical elements of a model need Identity to represent concrete concepts. The state is the temporal intersection of an Identity at a given point in a life cycle with a Value that permanently exists.  
 8. **Data** - Data structure and values are eternal and directly contribute to code size and associated complications. It is also the place where there is the greatest control.
 8. **Refactor** - There is no way to improve a piece code unless it is studied and revised, not to accept this is to assert the first draft will always be the best and human doesn't make mistakes.
-9. **Frugal** - Better and cheaper to leverage existing robust code, prefer native language features over common libraries, common libraries over custom implementations.
+9. **Frugal** - Better and cheaper to compose existing robust code, prefer native language features over common libraries, small common libraries over frameworks when there are no other options than lightweight custom implementations.
  
