@@ -8,4 +8,4 @@ The statements contained here provide a validation guide for implementation prop
 
 - [Architectural Structure](https://github.com/rayk/open-criticide/wiki/Architectural-Structure) focuses on the application lifecycle of the large-scale elements and the patterns which are discernable within them. 
 
-Code Form aligns with the structure to drive the arrangement of directories files and the exposure of internal API's and their dependencies.
+- [Code Form] aligns with the structure to drive the arrangement of directories files and the exposure of internal API's and their dependencies.
