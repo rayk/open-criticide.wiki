@@ -6,6 +6,6 @@ The statements contained here provide a validation guide for implementation prop
 
 - [Axioms & Idioms](https://github.com/rayk/open-criticide/wiki/Axioms-and-Idioms) describe generic reusable implementations for common code task. Written in the cookbook style the objective is to provide dependable code arrangments which are aligned the to implementation objectives.
 
-- [Architectural Structure]() focuses on the application lifecycle of the large-scale elements and the patterns which are discernable within them. 
+- [Architectural Structure](https://github.com/rayk/open-criticide/wiki/Architectural-Structure) focuses on the application lifecycle of the large-scale elements and the patterns which are discernable within them. 
 
 Code Form aligns with the structure to drive the arrangement of directories files and the exposure of internal API's and their dependencies.
