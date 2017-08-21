@@ -4,7 +4,7 @@ The statements contained here provide a validation guide for implementation prop
 
 - [Code Style & Standard](), are the least volatile of all the approaches that have been adopted here and hence is greatly automated and closed to variation. 
 
-- [Axions & Idioms](https://github.com/rayk/open-criticide/wiki/Axions-and-Idioms) describe generic reusable implementations for common code task. Written in the cookbook style the objective is to provide dependable code arrangments which are aligned the to implementation objectives.
+- [Axioms & Idioms](https://github.com/rayk/open-criticide/wiki/Axioms-and-Idioms) describe generic reusable implementations for common code task. Written in the cookbook style the objective is to provide dependable code arrangments which are aligned the to implementation objectives.
 
 - [Architectural Structure]() focuses on the application lifecycle of the large-scale elements and the patterns which are discernable within them. 
 
