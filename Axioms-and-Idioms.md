@@ -36,7 +36,7 @@ _Where by position:_
 
 _Where by symbol:_
 
-- ```::``` is a separator, to the left of which is the function name, to the right is the input.
+- ```::``` is a separator _(aka is a member of)_, to the left of which is the function name, to the right is the input type that defines the function.
 
 - ```->``` is a output _(aka Infix)_, to the right of which is the type of the output, to the left is the input.
 
