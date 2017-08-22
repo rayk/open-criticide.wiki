@@ -112,12 +112,16 @@ _calling calculateTax with one number_
 ```javascript
 const tax = calculateTax(15.0);
 assert(isFunction(tax)); //=> true
+//
+// later
+//
+tax(238.23) => 35.73
 ```
 
 _calling calculateTax with two numbers_
 
 ```javascript
 const tax = calculateTax(15.0, 238.23);
-assert(isNumber(tax)); //=> true;
+assert(isNumber(tax)); //=> true (35.73);
 ```
 
