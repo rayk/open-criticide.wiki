@@ -175,4 +175,5 @@ _* All the usual mathematical algebraic variable rules apply to ```a```, ```b```
 
 Previously we defined a function ```rangeCheck :: (Number, Number) -> (Number -> Boolean)``` and we guessed from its signature it checks that a **Number** parameter is within the range of the of two previously supplied **Number** s. 
 
+It also does not require much insight to understand that ```rangeCheck``` could be used with **Date** and for that matter **String** comparing the length of two **String**.
   
