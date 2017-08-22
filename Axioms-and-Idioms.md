@@ -78,4 +78,4 @@ You suggested it, the above is a type signature for a simple closure that accept
 
 > ```applyCalculation :: ((Number -> Number), [Number]) -> [Number]```
 
-- The function **applyCalculation** accepts a **Function**, that when called accepts a **Number** and returns a **Number** and a list of **Number** in that order and returns a list of **Number**.
+- The function **applyCalculation** accepts a **Function**, that _when called_ accepts a **Number** and returns a **Number** and a list of **Number** in that order and returns a list of **Number**.
