@@ -167,7 +167,9 @@ const evenTest = isEven([8, 6, 7, 5, 3, 0, 9]); //=> [true, true, false, false, 
 _* All the usual mathematical algebraic variable rules apply to ```a```, ```b``` ..._
 
 ---
+
 _We are about to move onto using the annotation to express constraints and aliases, which builds on the above. It is worth investing time in having a solid understanding of the above before we attempt to use some of the power of the annotations._
+
 ---
  
 
