@@ -101,3 +101,7 @@ The ambiguity and combinations arise from JavaScripts flexibility to accept mult
 > ```calculateTax :: Number -> Number -> Number```
 
 - The function **calculateTax** accepts **Number** and returns a **Function**, that _when called_ accepts a **Number** and returns a number.
+
+As **all** functions can be curryed the following can also be stated:
+
+- The function **calculateTax** accepts **Number** and another **Number** in that order and returns a **Number**
