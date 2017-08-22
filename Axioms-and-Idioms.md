@@ -74,7 +74,7 @@ One of the most common arguments passing into functions and returned from functi
 
 - The function **rangeCheck** accepts a **Number** and another **Number** and returns a **Function** that accepts a **Number** and returns a **Boolean**.
 
-You suggested it, the above is a type signature for a simple closure that accepts a min and max and returns a function that can be called to check if a given number is within the range.
+You guessed it, the above is a type signature for a simple closure that accepts a min and max and returns a function that can be called to check if a given number is within the range.
 
 > ```applyCalculation :: ((Number -> Number), [Number]) -> [Number]```
 
@@ -85,3 +85,19 @@ You suggested it, the above is a type signature for a simple closure that accept
 :microscope: _We have finished with the simple and now are going to move an area that will require some background knowledge of [partial application](http://randycoulman.com/blog/2016/06/07/thinking-in-ramda-partial-application/) and [currying](https://en.wikipedia.org/wiki/Currying), it is worth taking a closer look at these core concepts if you not completely comfortable._  
 
 ---
+
+:round_pushpin: For context, the behaviour of currying as it discussed for the purposes of this guide is best explained as: 
+
+> ```g = curry(f :: (A, B, C) -> D)``` 
+
+then the following calling sequence is equivalent:
+
+> ```g(a)(b)(c) == g(a)(b,c) == g(a,b)(c) == g(a,b,c) == f(a,b,c)```
+
+The ambiguity and combinations arise from JavaScripts flexibility to accept multiple parameters, hence ```->``` can not just be right binding.
+
+---
+
+> ```calculateTax :: Number -> Number -> Number```
+
+- The function **calculateTax** accepts **Number** and returns a **Function**, that _when called_ accepts a **Number** and returns a number.
