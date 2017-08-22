@@ -79,3 +79,9 @@ You suggested it, the above is a type signature for a simple closure that accept
 > ```applyCalculation :: ((Number -> Number), [Number]) -> [Number]```
 
 - The function **applyCalculation** accepts a **Function**, that _when called_ accepts a **Number** and returns a **Number** and a list of **Number** in that order and returns a list of **Number**.
+
+---
+
+:microscope: _We have finished with the simple and now are going to move an area that will require some background knowledge of [partial application](http://randycoulman.com/blog/2016/06/07/thinking-in-ramda-partial-application/) and [currying](https://en.wikipedia.org/wiki/Currying), it is worth taking a closer look at these core concepts if you completely comfortable._  
+
+---
