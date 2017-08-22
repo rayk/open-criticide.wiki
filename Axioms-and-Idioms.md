@@ -104,4 +104,21 @@ The ambiguity and combinations arise from JavaScripts flexibility to accept mult
 
 As **all** functions can be curryed the following can also be stated:
 
-- The function **calculateTax** accepts **Number** and another **Number** in that order and returns a **Number**
+- The function **calculateTax** accepts **Number** and another **Number** in that order and returns a **Number**. 
+
+From an implementation perspective this would look like:
+
+_calling calculateTax with one number_
+
+```javascript
+const tax = calculateTax(15.0);
+assert(isFunction(tax)); //=> true
+```
+
+_calling calculateTax with two numbers_
+
+```javascript
+const tax = calculateTax(15.0, 238.23);
+assert(isNumber(tax)); //=> true;
+```
+
