@@ -171,7 +171,8 @@ _* All the usual mathematical algebraic variable rules apply to ```a```, ```b```
 :hocho: _We are about to move onto using the annotation to express constraints, which builds on the above. It is worth investing time in gaining a solid understanding of the above before we attempt to use some of the power of the annotations._
 
 ---
+#### Constraints
 
-Previously we defined a function ```rangeCheck :: (Number, Number) -> (Number -> Boolean)``` and we guessed from its signature it checks that a **Number** parameter is within the range of the of two previously supplied numbers. 
+Previously we defined a function ```rangeCheck :: (Number, Number) -> (Number -> Boolean)``` and we guessed from its signature it checks that a **Number** parameter is within the range of the of two previously supplied **Number** s. 
 
   
