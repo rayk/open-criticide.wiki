@@ -124,4 +124,44 @@ _calling calculateTax with two numbers_
 const tax = calculateTax(15.0, 238.23);
 assert(isNumber(tax)); //=> true (35.73);
 ```
+#### Variable Types
 
+You can probably see that when it comes to `maps` the above could open the door to combinational explosions.
+
+For example, javaScript map that handles generic types:
+
+```javascript
+// map :: (String -> String) -> [String] -> [String]
+map(word => word.toUpperCase(), ['foo', 'bar', 'baz']); //=> ["FOO", "BAR", "BAZ"]
+
+// map :: (String -> Number) -> [String] -> [Number]
+map(word => word.length, ['Four', 'score', 'and', 'seven']); //=> [4, 5, 3, 5]
+
+// map :: (Number -> Number) -> [Number] -> [Number]
+map(n => n * n, [1, 2, 3, 4, 5]); //=> [1, 4, 9, 16, 25]
+
+// map :: (Number -> Boolean) -> [Number] -> [Boolean]
+map(n => n % 2 === 0, [8, 6, 7, 5, 3, 0, 9]); //=> [true, true, false, false, false, true, false]
+```
+
+There is a convention to handle this, which can be derived from what we have already covered.
+
+If we look at [spec](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/Array/map) for `Array.prototype.map()` we can see the first parameter is a function that a single element of type and returns an element of a second. We already have the Nomenclature for this, it is ```( -> )```, the actual type to the left of ```->``` could be anything. To represent this we use the variable ```a```, the resulting type to the right could be the same or different primitive type which we will represent with ```b```. ```(a -> b)```
+
+The second parameter is a list of inputs of the same type which the first parameter function accepts, so a list of ```a``` written as ```[a]``` and finally ```map``` returns a list of the first parameter function returns.
+
+_Therefore:_ ```map :: (a -> b) -> [a] -> [b]``` is the signiture for map. _Remember to read this with currying in mind_
+
+```javascript
+const isEven = map(n => n % 2 ===0);
+//
+// later
+//
+const evenTest = isEven([8, 6, 7, 5, 3, 0, 9]); //=> [true, true, false, false, false, true, false]
+```   
+
+> ```map :: (a -> b) -> [a] -> [b]```
+
+- The function **map** accepts **Function** that _when called_ accepts an arbitrary type **a** and returns an arbitrary type **b**, when called with no other arguments returns **Function** that _when called_ accepts a list of **a** and returns a list of **b** 
+
+  
