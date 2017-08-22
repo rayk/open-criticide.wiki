@@ -74,4 +74,8 @@ One of the most common arguments passing into functions and returned from functi
 
 - The function **rangeCheck** accepts a **Number** and another **Number** and returns a **Function** that accepts a **Number** and returns a **Boolean**.
 
-You suggested it, the above is a type singiture for a simple closure that accepts a min and max and returns a function that can be called to check if a given number is within the range.
+You suggested it, the above is a type signature for a simple closure that accepts a min and max and returns a function that can be called to check if a given number is within the range.
+
+> ```applyCalculation :: ((Number -> Number), [Number]) -> [Number]```
+
+- The function **applyCalculation** accepts a **Function**, that accepts a **Number** and returns a **Number** and a list of **Number** in that order and returns a list of **Number**.
