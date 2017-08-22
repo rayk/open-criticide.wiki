@@ -52,7 +52,7 @@ It does not take too much to imagine what the charAt function does.
 
 - The function **foundAtPos** accepts a **Number** and a **String** and another **String** in that order and returns a **Boolean**.
 
-#### List Values
+#### List Inputs & Outputs
 Often we would pass a homogenous list into a function.
 
 > ```addAll :: [Number] -> Number```
@@ -68,4 +68,10 @@ Often we would pass a homogenous list into a function.
 - The function **addToList** accepts a **Number** and a list of **Number** and returns a list of **Number**.
 
 #### Functions Inputs & Outputs
-One of the most common arguments passing into functions and returned from functions are other functions. If we were to represent this type just using ```Function``` this starts to become opaque quick, we can no longer see what is the type signature or the passed or returned function. Therefore when we want to know that 
+One of the most common arguments passing into functions and returned from functions are other functions. If we were to represent this type just using ```Function``` this starts to become opaque quick, we can no longer see what is the type signature or the passed or returned function. Therefore when we want visibility into passed in function or return function we can inline the function signature.
+
+> ```rangeCheck :: (Number, Number) -> (Number -> Boolean)```
+
+- The function **rangeCheck** accepts a **Number** and another **Number** and returns a **Function** that accepts a **Number** and returns a **Boolean**.
+
+You suggested it, the above is a type singiture for a simple closure that accepts a min and max and returns a function that can be called to check if a given number is within the range.
