@@ -19,7 +19,7 @@ Annotating type signatures provides an easy abstract way to think about and work
 
 Using [Hindly-Milner](https://en.wikipedia.org/wiki/Hindley%E2%80%93Milner_type_system) as a starting point, we extend as required. 
 
-As JavaScript is dynamically typed, there is no simple and clean way to enforce types, hence our annotations exist only as descriptions and way for use to reasonable our code.  
+As JavaScript is dynamically typed, there is no simple and clean way to enforce types, hence our annotations exist only as descriptions and way for us to reason about our code. Bring this type of discipline to our thinking will later allow up to leverage the power of dynamic typing in safe manner.   
 
 #### Input & Output Argument Types
 The annotation for expressing a simple function that accepts a word and returns the number of characters in that word.
