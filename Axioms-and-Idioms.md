@@ -153,7 +153,7 @@ The second parameter is a list of inputs of the same type which the first parame
 _Therefore:_ ```map :: (a -> b) -> [a] -> [b]``` is the signiture for map. _Remember to read this with currying in mind_
 
 ```javascript
-const isEven = map(n => n % 2 ===0);
+const isEven = map(n => n % 2 === 0);
 //
 // later
 //
