@@ -144,9 +144,9 @@ map(n => n * n, [1, 2, 3, 4, 5]); //=> [1, 4, 9, 16, 25]
 map(n => n % 2 === 0, [8, 6, 7, 5, 3, 0, 9]); //=> [true, true, false, false, false, true, false]
 ```
 
-There is a convention to handle this, which can be derived from what we have already covered.
+The arbitrary types can be handled with an algebraic variable standing for the type.
 
-If we look at [spec](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/Array/map) for `Array.prototype.map()` we can see the first parameter is a function that a single element of type and returns an element of a second. We already have the Nomenclature for this, it is ```( -> )```, the actual type to the left of ```->``` could be anything. To represent this we use the variable ```a```, the resulting type to the right could be the same or different primitive type which we will represent with ```b```. ```(a -> b)```
+If we look at [spec](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/Array/map) for `Array.prototype.map()` we can see the first parameter is a function that a single element of type and returns an element of a second. We already have the Nomenclature for this, it is ```( -> )```, the actual type to the left of ```->``` could be anything. To represent this we use the algebraic variable ```a```, the resulting type to the right could be the same or different primitive type which we will represent with algebraic ```b```. ```(a -> b)```
 
 The second parameter is a list of inputs of the same type which the first parameter function accepts, so a list of ```a``` written as ```[a]``` and finally ```map``` returns a list of the first parameter function returns.
 
@@ -162,6 +162,11 @@ const evenTest = isEven([8, 6, 7, 5, 3, 0, 9]); //=> [true, true, false, false, 
 
 > ```map :: (a -> b) -> [a] -> [b]```
 
-- The function **map** accepts **Function** that _when called_ accepts an arbitrary type **a** and returns an arbitrary type **b**, when called with no other arguments returns **Function** that _when called_ accepts a list of **a** and returns a list of **b** 
+- The function **map** accepts **Function** that _when called_ accepts an arbitrary type **a** and returns an arbitrary type **b**, when called with no other arguments returns **Function** that _when called_ accepts a list of **a** and returns a list of **b**.
+
+_* All the usual mathematical algebraic variable rules apply to ```a```, ```b``` ..._
+
+
+ 
 
   
