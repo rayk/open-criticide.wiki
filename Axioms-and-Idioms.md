@@ -177,7 +177,9 @@ Previously we defined a function ```rangeCheck :: (Number, Number) -> (Number ->
 
 It also does not require much insight to understand that ```rangeCheck``` could be used with **Date** and for that matter **String** comparing the length of two **String**. 
 
-```rangeCheck :: a -> a -> a -> b```
+> ```rangeCheck :: a -> a -> a -> b```
+
+- The function **rangeCheck** accepts three parameters **a** of the same type and returns **b**
 
 In essence what we are saying that this function could work with anything we could a comparison on. How do we express this in the annotation?
 
