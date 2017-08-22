@@ -38,7 +38,7 @@ _Where by symbol:_
 
 - ```::``` is a separator, to the left of which is the function name, to the right is the input.
 
-- ```->``` is a output, to the right of which is the type of the output.
+- ```->``` is a output _(aka Infix)_, to the right of which is the type of the output, to the left is the input.
 
 Notice the annotation does not concern itself with parameter names, just their types. So in talking about the above function, we would say _"The function **length** accepts a **String** and Returns a **Number**"_.
 
