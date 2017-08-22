@@ -13,3 +13,59 @@ Each code recipe is motivative by the one or more of the following self-evident 
 8. **Refactor** - There is no way to improve a piece code unless it is studied and revised, not to accept this is to assert the first draft will always be the best and human doesn't make mistakes.
 9. **Frugal** - Better and cheaper to compose existing robust code, prefer native language features over common libraries, small common libraries over frameworks when there are no other options than lightweight custom implementations.
  
+### Annotation & Nomenclature
+
+Annotating type signatures provides an easy abstract way to think about and work with the behaviour of a function. Unfortunately, there isn't a particularly well-accepted JavaScript favoured type system annotation. 
+
+Using [Hindly-Milner](https://en.wikipedia.org/wiki/Hindley%E2%80%93Milner_type_system) as a starting point, we extend as required. 
+
+A simple function accepts a word and returns the number of characters in that word is expressed as:
+
+#### Input & Output Argument Types
+The annotation for expressing a simple function that accepts a word and returns the number of characters in that word.
+
+> ```length :: String -> Number```
+
+_Where by position:_
+
+- ```length``` is the function name.
+
+- ```String``` is the input of type String.
+
+- ```Number``` is the result of type number.
+
+_Where by symbol:_
+
+- ```::``` is a separator, to the left of which is the function name, to the right is the input.
+
+- ```->``` is a output, to the right of which is the type of the output.
+
+Notice the annotation does not concern itself with parameter names, just their types. So in talking about the above function, we would say _"The function **length** accepts a **String** and Returns a **Number**"_.
+
+> ```charAt :: (Number, String) -> String```
+
+- The function **charAt** accepts a **Number** and a **String** in that order and returns a **String**. 
+
+It does not take too much to imagine what the charAt function does.
+
+> ```foundAtPos :: (Number, String, String) -> Boolean```
+
+- The function **foundAtPos** accepts a **Number** and a **String** and another **String** in that order and returns a **Boolean**.
+
+#### List Values
+Often we would pass a homogenous list into a function.
+
+> ```addAll :: [Number] -> Number```
+
+- The function **addAll** accepts a list of **Number** and returns a **Number**. 
+
+> ```addLines :: [[Number]] -> [Number]```
+
+- The function **addLines** accepts a list of list of **Number** and returns a list of **Number**.
+
+> ```addToList :: (Number, [Number]) -> [Number]```
+
+- The function **addToList** accepts a **Number** and a list of **Number** and returns a list of **Number**.
+
+#### Functions Inputs & Outputs
+One of the most common arguments passing into functions and returned from functions are other functions. If we were to represent this type just using ```Function``` this starts to become opaque quick, we can no longer see what is the type signature or the passed or returned function. Therefore when we want to know that 
