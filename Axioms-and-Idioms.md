@@ -192,3 +192,7 @@ There exist a [common set](https://github.com/fantasyland/fantasy-land/) of alge
 For now, let's accept there is type [Ord](https://github.com/fantasyland/fantasy-land/#ord) that defines an ordered type, where ``a < b`` returns a meaningful result. This allows us to write.
 
 > ```rangeCheck :: Ord a => a -> a -> -> a -> b```
+
+We can do the same for the map function that we described above.
+
+> ```map :: Functor f => (a -> b) -> f a -> f b```
