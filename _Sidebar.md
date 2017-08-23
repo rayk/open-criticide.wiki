@@ -8,6 +8,6 @@
 ---
 - [Style & Standard](https://github.com/rayk/open-criticide/wiki/Code-Style)
 - [Axiom & Idioms](https://github.com/rayk/open-criticide/wiki/Axioms-and-Idioms)
-  - [Annotations](https://github.com/rayk/open-criticide/wiki/Axioms-and-Idioms#annotation--nomenclature)
+  - [Annotations](https://github.com/rayk/open-criticide/wiki/Annotation-&-Nomenclature)
 - [Structure](https://github.com/rayk/open-criticide/wiki/Architectural-Structure)
 - [Code Form](https://github.com/rayk/open-criticide/wiki/Code-Form)
