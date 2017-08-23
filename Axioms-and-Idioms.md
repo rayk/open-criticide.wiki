@@ -187,4 +187,4 @@ Enter ```=>``` fat arrow, which can be read as _must satisfy some given typeclas
 
 ##### Typeclass
 
-There exist a [common set](https://github.com/fantasyland/fantasy-land/) of algebraic structures which can be used to constrain the parameters a function. Each of theses types, for example, [Functor](https://github.com/fantasyland/fantasy-land/#functor), [Monad](https://github.com/fantasyland/fantasy-land#monad), [Maybe](https://github.com/ramda/ramda-fantasy/blob/master/docs/Maybe.md), etc are explored in the idioms.
+There exist a [common set](https://github.com/fantasyland/fantasy-land/) of algebraic structures which can be used to constrain the parameters a function. Each of theses types, for example, [Functor](https://github.com/fantasyland/fantasy-land/#functor), [Monad](https://github.com/fantasyland/fantasy-land#monad), [Maybe](https://github.com/ramda/ramda-fantasy/blob/master/docs/Maybe.md), [Ord](https://github.com/fantasyland/fantasy-land/#ord) etc are explored in the idioms.
