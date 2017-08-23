@@ -184,4 +184,7 @@ It also does not require much insight to understand that ```rangeCheck``` could 
 In essence what we are saying that this function could work with anything we could a comparison on. How do we express this in the annotation?
 
 Enter ```=>``` fat arrow, which can be read as _must satisfy some given typeclass_. 
-  
+
+##### Typeclass
+
+There exist a [common set](https://github.com/fantasyland/fantasy-land/) of algebraic structures which can be used to constrain the parameters a function. Each of theses types, for example, [Functor](https://github.com/fantasyland/fantasy-land/#functor), [Monad](https://github.com/fantasyland/fantasy-land#monad), [Maybe](https://github.com/ramda/ramda-fantasy/blob/master/docs/Maybe.md), etc are explored in the idioms.
