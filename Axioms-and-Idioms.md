@@ -193,6 +193,8 @@ For now, let's accept there is type [Ord](https://github.com/fantasyland/fantasy
 
 > ```rangeCheck :: Ord a => a -> a -> -> a -> b```
 
-We can do the same for the map function that we described above.
+We can do the same for the map function that we described above, as ```map :: (a -> b) -> [a] -> [b]```. This time we use the [Functor](https://github.com/fantasyland/fantasy-land/#functor) type, which itself implements map.
 
 > ```map :: Functor f => (a -> b) -> f a -> f b```
+
+Again we will drill into this in detail in the idioms.
