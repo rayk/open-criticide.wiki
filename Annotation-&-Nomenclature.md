@@ -1,6 +1,6 @@
 Annotating type signatures provides an easy abstract way to think about and work with the behaviour of a function.  Our idioms are described using these annotations and code examples. Unfortunately, there isn't a particularly well-accepted JavaScript favoured type system annotation. 
 
-The description below of the annotations has deliberately been done with least amount of code examples as possible so that strong understanding of the principals can be achieved before corner cases and JavaScript specifics are dealt with. The foundation of this annotation is [Hindly-Milner](https://en.wikipedia.org/wiki/Hindley%E2%80%93Milner_type_system). 
+The description below of the annotations has deliberately been done with least amount of code examples as possible so that strong understanding of the principals can be achieved before corner cases and JavaScript specifics are dealt with. The foundation of this annotation is [Hindly-Milner](https://en.wikipedia.org/wiki/Hindley%E2%80%93Milner_type_system), you can read more [here](https://drboolean.gitbooks.io/mostly-adequate-guide/content/ch7.html). 
 
 As JavaScript is dynamically typed, there is no simple and clean way to enforce types, hence our annotations exist only as descriptions and way for us to reason about our code. Bring this type of discipline to our thinking will later allow up to leverage the power of dynamic typing in a safe manner.   
 
