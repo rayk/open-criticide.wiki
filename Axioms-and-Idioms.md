@@ -173,7 +173,7 @@ _* All the usual mathematical algebraic variable rules apply to ```a```, ```b```
 ---
 #### Constraints
 
-Previously we defined a function ```rangeCheck :: (Number, Number) -> (Number -> Boolean)``` and we guessed from its signature it checks that a **Number** parameter is within the range of the of two previously supplied **Number** s. 
+Previously we defined a function ```rangeCheck :: (Number, Number) -> (Number -> Boolean)``` and we guessed from its signature it checks that a **Number** parameter is within the range of the of two previously supplied **Number**(s). 
 
 It also does not require much insight to understand that ```rangeCheck``` could be used with **Date** and for that matter **String** comparing the length of two **String**. 
 
@@ -187,4 +187,6 @@ Enter ```=>``` fat arrow, which can be read as _must satisfy some given typeclas
 
 ##### Typeclass
 
-There exist a [common set](https://github.com/fantasyland/fantasy-land/) of algebraic structures which can be used to constrain the parameters a function. Each of theses types, for example, [Functor](https://github.com/fantasyland/fantasy-land/#functor), [Monad](https://github.com/fantasyland/fantasy-land#monad), [Maybe](https://github.com/ramda/ramda-fantasy/blob/master/docs/Maybe.md), [Ord](https://github.com/fantasyland/fantasy-land/#ord) etc are explored in the idioms.
+There exist a [common set](https://github.com/fantasyland/fantasy-land/) of algebraic structures which can be used to constrain the parameters a function. Each of these types, for example, [Functor](https://github.com/fantasyland/fantasy-land/#functor), [Monad](https://github.com/fantasyland/fantasy-land#monad), [Maybe](https://github.com/ramda/ramda-fantasy/blob/master/docs/Maybe.md), [Ord](https://github.com/fantasyland/fantasy-land/#ord) etc are explored in the idioms.
+
+For now, let's accept there is type [Ord](https://github.com/fantasyland/fantasy-land/#ord) that defines an ordered type, where ``a < b`` returns a meaning resulting.
